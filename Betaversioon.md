@@ -1,4 +1,4 @@
-´´´Python
+```python
 # Projekt: Külmkapihaldur
 # Autorid: Laura Kaisa Kreitzberg, Katariina Järvan
 #
@@ -284,4 +284,4 @@ tk.Button(rida2, text="Kustuta kõik", command=kustuta_koik, width=16).pack(side
 uuenda_nimekiri()
 aken.mainloop()
 
-´´´
+```
