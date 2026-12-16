@@ -5,3 +5,8 @@
 
 -[Projekti algversioon](Alfaversioon.md)
 
+-[Projekti lõppversioon](Betaversioon.md)
+
+-[Lõppkommentaar](Betaversioonikommentaar.md)
+
+-[Esitluse link](Esitluselink.md)
