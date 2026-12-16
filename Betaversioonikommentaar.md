@@ -1,1 +1,3 @@
 
+
+Nii nagu ka alfaversiooni puhul, kasutasime projekti lõppversiooni valmistamisel tehisaru 1. koodi veakohtade kontrolliks, see tähendab, et võttes arvesse programmi eesmärki, lasime keelemudelil (ChatGPT ja Claude) hinnata, kas kusagil on puuduseid või võimalikke valukohti (nt soovitas TI spliti asemel rspliti kasutada ning raskemate funktsioonide puhul tõsiselt hätta jäädes viga leida) ja 2. keerukamate käskude leidmiseks ning kasutama õppimiseks, st me väljendasime tehisarule oma eesmärki ja ta andis meile käsu ning näite, kuidas seda kasutada. Tehisarult õpitud käsud olid: datetime (ja sellega seoses strptime), Path, quote, days attribuut ja eespool mainitud rspliti käsk. Lisaks aitas TI mõista, kuidas webbrowserit ja sellega seostuvaid attribuute peaks kasutama. 
